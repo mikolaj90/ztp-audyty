@@ -250,6 +250,13 @@
       "notified_at": "2026-11-17",
       "opinion_documents": [],
       "post_audit_documents": []
+    },
+    "https://ztp.krakow.pl/rower/audyty/audyt/przebudowa-ul-korepty": {
+      "title": "Przebudowa ul. Korepty",
+      "location": "ul. Korepty",
+      "notified_at": "2026-11-26",
+      "opinion_documents": [],
+      "post_audit_documents": []
     }
   }
 }
