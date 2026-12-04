@@ -257,6 +257,27 @@
       "notified_at": "2026-11-26",
       "opinion_documents": [],
       "post_audit_documents": []
+    },
+    "https://ztp.krakow.pl/rower/audyty/audyt/budowa-ul-obroncow-modlina": {
+      "title": "Budowa ul. Obrońców Modlina",
+      "location": "ul. Obrońców Modlina",
+      "notified_at": "2026-12-04",
+      "opinion_documents": [],
+      "post_audit_documents": []
+    },
+    "https://ztp.krakow.pl/rower/audyty/audyt/przebudowa-skrzyzowania-ul-krasickiego-dlugosza-z-placem-serkowskiego": {
+      "title": "Przebudowa skrzyżowania ul. Krasickiego, Długosza z Placem Serkowskiego",
+      "location": "Placem Serkowskiego",
+      "notified_at": "2026-12-04",
+      "opinion_documents": [],
+      "post_audit_documents": []
+    },
+    "https://ztp.krakow.pl/rower/audyty/audyt/budowa-drogi-klasy-l-dla-strefy-aktywnosci-gospodarczej-krakow-nowa-huta-przyszlosci": {
+      "title": "Budowa drogi klasy L dla Strefy Aktywności Gospodarczej Krakow Nowa Huta Przyszłości",
+      "location": "Budowa drogi klasy L dla Strefy Aktywności Gospodarczej Krakow Nowa Huta Przyszłości",
+      "notified_at": "2026-12-04",
+      "opinion_documents": [],
+      "post_audit_documents": []
     }
   }
 }
