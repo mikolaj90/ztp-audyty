@@ -278,6 +278,27 @@
       "notified_at": "2026-12-04",
       "opinion_documents": [],
       "post_audit_documents": []
+    },
+    "https://ztp.krakow.pl/rower/audyty/audyt/przebudowa-skrzyzowania-ul-lobzowskiej-i-garbarskiej": {
+      "title": "Przebudowa skrzyżowania ul. Łobzowskiej i Garbarskiej",
+      "location": "ul. Łobzowskiej i Garbarska",
+      "notified_at": "2026-12-08",
+      "opinion_documents": [],
+      "post_audit_documents": []
+    },
+    "https://ztp.krakow.pl/rower/audyty/audyt/rozbudowa-ul-pollanki": {
+      "title": "Rozbudowa ul. Półłanki",
+      "location": "ul. Półłanki",
+      "notified_at": "2026-12-08",
+      "opinion_documents": [],
+      "post_audit_documents": []
+    },
+    "https://ztp.krakow.pl/rower/audyty/audyt/budowa-sciezki-rowerowej-laczacej-istniejace-ciagi-rowerowe-wzdluz-al-powstancow-slaskich-powstancow-wielkopolskich-ul-wielickiej-wezel-ska-podgorze": {
+      "title": "Budowa ścieżki rowerowej łączącej istniejące ciągi rowerowe wzdłuż al. Powstańców Śląskich, Powstańców Wielkopolskich, ul. Wielickiej – węzeł SKA Podgórze",
+      "location": "ul. Wielickiej – węzeł SKA Podgórze",
+      "notified_at": "2026-12-08",
+      "opinion_documents": [],
+      "post_audit_documents": []
     }
   }
 }
