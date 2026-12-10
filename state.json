@@ -299,6 +299,15 @@
       "notified_at": "2026-12-08",
       "opinion_documents": [],
       "post_audit_documents": []
+    },
+    "https://ztp.krakow.pl/rower/audyty/audyt/budowa-buspasa-w-ciagu-ulicy-nowohuckiej-na-skrzyzowaniu-z-ulica-kuklinskiego": {
+      "title": "Buspas w ciągu ul. Nowohuckiej na skrzyżowaniu z ul. Kuklińskiego",
+      "location": "ul. Nowohuckiej na skrzyżowaniu / ul. Kuklińskiego",
+      "notified_at": "2026-12-10",
+      "opinion_documents": [
+        "https://ztp.krakow.pl/wp-content/uploads/2020/11/Audyt-94-_Budowa-buspasa-w-ciagu-ul.-Nowohuckiej-na-skrzyzowaniu-z-ulica-Kuklinskiego_..docx"
+      ],
+      "post_audit_documents": []
     }
   }
 }
